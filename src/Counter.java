@@ -12,5 +12,9 @@ public class Counter {
     public int getValue(){
         return value;
     }
+    @Override
+    public String toString(){
+        return getClass().getSimpleName()+": "+ value;
+    }
 }
 
